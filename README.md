@@ -2,9 +2,12 @@
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Web%20%7C%20Pad-brightgreen)]()
+[![在线体验](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-GitHub%20Pages-orange)](https://zsssal1012-design.github.io/English-Dictation/)
 
 > 面向初中生的**英语默写练习工具**。单元词库、短语翻译录入、不规则动词、三折叠积木组装全部内置，
 > 一个 HTML 文件跑遍平板、手机、电脑浏览器；也可以装成 Android APK 离线使用。
+
+**🎧 在线体验（零安装，点开即用）**：https://zsssal1012-design.github.io/English-Dictation/
 
 **English**: An offline-first English dictation practice app for middle school students.
 Single-file web app + zero-dependency Android WebView shell. No framework, no server, no account.
