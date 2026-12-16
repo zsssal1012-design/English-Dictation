@@ -42,7 +42,8 @@ npm install
 npm run dev      # 本地开发预览
 npm run build    # 打包成单文件 HTML -> web/dist/index.html
 ```
-把 `web/dist/index.html` 覆盖到 `android/assets/index.html`，再执行 `build/` 里的脚本即可重新出包。
+打包流程：`web/dist/index.html` → 覆盖 `android/assets/index.html` → 用 `aapt` + `javac` + `dx` + `zipalign` + `apksigner` 出包（**不需要 Gradle / Android Studio**）。
+> 签名密钥（keystore）**不进入本仓库**，重新出包时请自备。
 
 ---
 
