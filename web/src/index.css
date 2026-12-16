@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* 页面底色: 天蓝渐变 + 三团柔光。
+   Liquid Glass 的"clear"玻璃需要背景有可折射的内容——
+   纯色平板上会读成一块灰药丸, 所以这层底色必须保留。 */
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+body {
+  margin: 0;
+  color: #1f2937;
+  font-family: -apple-system, "PingFang SC", "HarmonyOS Sans SC", "MiSans",
+    "Microsoft YaHei", sans-serif;
+  background: linear-gradient(135deg, #eaf4ff 0%, #e3edff 55%, #d6e6ff 100%);
+}
+body::before,
+body::after,
+html::before {
+  content: "";
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(60px);
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.5;
+}
+html::before {
+  width: 38vw;
+  height: 38vw;
+  left: 42%;
+  top: 30vh;
+  background: #bae6fd;
+}
+body::before {
+  width: 48vw;
+  height: 48vw;
+  left: -12vw;
+  top: -20vh;
+  background: #93c5fd;
+  opacity: 0.55;
+}
+body::after {
+  width: 44vw;
+  height: 44vw;
+  right: -10vw;
+  bottom: -18vh;
+  background: #a5b4fc;
+}
+#root {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+}
+* {
+  -webkit-tap-highlight-color: transparent;
+}
