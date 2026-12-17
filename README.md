@@ -32,21 +32,20 @@ Single-file web app + zero-dependency Android WebView shell. No framework, no se
 
 ## 🚀 三种用起来的方式
 
-**① 双击就能用（推荐给家长）**
-下载 [`dist/english-dictation.html`](dist/english-dictation.html)，双击用浏览器打开即可。可以放桌面、发微信、丢进平板。
+**① 在线玩（最快，零安装）**
+https://zsssal1012-design.github.io/English-Dictation/
 
-**② 装成 App（平板 / 手机）**
-安装 [`dist/English-Dictation.apk`](dist/English-Dictation.apk)。横屏全屏、无地址栏，离线可用。
+**② 下载最新版（固定链接，永远指向最新构建）**
+https://github.com/zsssal1012-design/English-Dictation/releases/latest
+
+里面有 `English-Dictation.apk`（已签名，可直接覆盖安装旧版、数据保留）和 `english-dictation.html`（双击就能用）。
+> 每次推代码，GitHub Actions 会自动重新构建并刷新这个 Release，不需要手动发版。
 
 **③ 自己改、自己编译**
 ```bash
-cd web
-npm install
-npm run dev      # 本地开发预览
-npm run build    # 打包成单文件 HTML -> web/dist/index.html
+cd web && npm install && npm run dev    # 本地开发
+bash scripts/build-apk.sh               # 一条命令：web 打包 + 出签名 APK
 ```
-打包流程：`web/dist/index.html` → 覆盖 `android/assets/index.html` → 用 `aapt` + `javac` + `dx` + `zipalign` + `apksigner` 出包（**不需要 Gradle / Android Studio**）。
-> 签名密钥（keystore）**不进入本仓库**，重新出包时请自备。
 
 ---
 
